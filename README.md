@@ -1,3 +1,5 @@
+![Meine Milch for Home Assistant, unofficial](docs/images/banner.png)
+
 # Meine Milch for Home Assistant (unofficial)
 
 Shows your milk deliveries and lab results in Home Assistant. For members of
@@ -10,6 +12,11 @@ This is a private community project. It is not affiliated with or endorsed by
 the Sennereiverband Südtirol, the dairies or KIM Keep In Mind GmbH.
 
 ## Sensors
+
+![Example dashboard with deliveries, lab results and reference quantity](docs/images/sensors.png)
+
+*Illustration with made-up data, not a screenshot. You arrange the cards on your
+own dashboard.*
 
 | Sensor | Unit |
 | --- | --- |
@@ -25,6 +32,8 @@ result available. The API does not state units. Litres, °C and % are
 assumptions; please compare them with the app or your milk statement.
 
 ## Installation
+
+[![Open this repository in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Joe02exe&repository=ha-meine-milch&category=integration)
 
 1. In HACS, open the menu and choose **Custom repositories**.
 2. Add `https://github.com/Joe02exe/ha-meine-milch` as type **Integration**.
