@@ -1,0 +1,3 @@
+pytest-homeassistant-custom-component
+# Pinned by Home Assistant; the test plugin patches its internals.
+habluetooth==7.1.2

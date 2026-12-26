@@ -1,7 +1,7 @@
 """Constants for the Meine Milch integration."""
 
-from datetime import timedelta
 import logging
+from datetime import timedelta
 
 DOMAIN = "meine_milch"
 LOGGER = logging.getLogger(__package__)

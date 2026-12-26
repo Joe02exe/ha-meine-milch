@@ -182,7 +182,9 @@ def parse_data(data: dict[str, Any]) -> MilkData:
 class MilkClient:
     """Client for app.milch.cloud."""
 
-    def __init__(self, session: aiohttp.ClientSession, token: str | None = None) -> None:
+    def __init__(
+        self, session: aiohttp.ClientSession, token: str | None = None
+    ) -> None:
         """Initialize the client."""
         self._session = session
         self._token = token
