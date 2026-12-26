@@ -1,0 +1,11 @@
+{
+  "domain": "meine_milch",
+  "name": "Meine Milch (unofficial)",
+  "codeowners": ["@Joe02exe"],
+  "config_flow": true,
+  "documentation": "https://github.com/Joe02exe/ha-meine-milch",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Joe02exe/ha-meine-milch/issues",
+  "version": "0.1.0"
+}
