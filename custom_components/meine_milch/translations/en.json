@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Meine Milch",
+        "description": "Enter the phone number registered with your dairy, written the same way as in the Meine Milch app. You will receive a code by SMS.",
+        "data": {
+          "phone_number": "Phone number"
+        }
+      },
+      "code": {
+        "title": "SMS code",
+        "description": "Enter the code sent to you by SMS.",
+        "data": {
+          "code": "SMS code"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Log in again",
+        "description": "Your login has expired. Continue to receive a new code by SMS."
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the server",
+      "phone_not_accepted": "The phone number was not accepted",
+      "invalid_code": "The login failed. Check the code."
+    },
+    "abort": {
+      "already_configured": "This farm is already set up",
+      "reauth_successful": "Login renewed",
+      "wrong_account": "This login belongs to a different farm"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_delivery": {
+        "name": "Last delivery"
+      },
+      "last_delivery_date": {
+        "name": "Last delivery date"
+      },
+      "milk_temperature": {
+        "name": "Milk temperature"
+      },
+      "month_quantity": {
+        "name": "Milk this month"
+      },
+      "reference_quantity": {
+        "name": "Reference quantity"
+      },
+      "reference_delivered": {
+        "name": "Delivered against reference quantity"
+      },
+      "fat": {
+        "name": "Fat"
+      },
+      "protein": {
+        "name": "Protein"
+      },
+      "urea": {
+        "name": "Urea"
+      },
+      "cell_count": {
+        "name": "Cell count"
+      },
+      "germ_count": {
+        "name": "Germ count"
+      }
+    }
+  }
+}

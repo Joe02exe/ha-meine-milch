@@ -1,0 +1,15 @@
+{
+  "entity": {
+    "sensor": {
+      "last_delivery": { "default": "mdi:tanker-truck" },
+      "month_quantity": { "default": "mdi:calendar-month" },
+      "reference_quantity": { "default": "mdi:scale-balance" },
+      "reference_delivered": { "default": "mdi:scale" },
+      "fat": { "default": "mdi:water-percent" },
+      "protein": { "default": "mdi:water-percent" },
+      "urea": { "default": "mdi:flask" },
+      "cell_count": { "default": "mdi:microscope" },
+      "germ_count": { "default": "mdi:bacteria" }
+    }
+  }
+}

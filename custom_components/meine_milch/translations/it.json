@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Meine Milch",
+        "description": "Inserisci il numero di telefono registrato presso la latteria, come nell'app Meine Milch. Riceverai un codice via SMS.",
+        "data": {
+          "phone_number": "Numero di telefono"
+        }
+      },
+      "code": {
+        "title": "Codice SMS",
+        "description": "Inserisci il codice ricevuto via SMS.",
+        "data": {
+          "code": "Codice SMS"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Accedi di nuovo",
+        "description": "L'accesso è scaduto. Continua per ricevere un nuovo codice via SMS."
+      }
+    },
+    "error": {
+      "cannot_connect": "Server non raggiungibile",
+      "phone_not_accepted": "Il numero di telefono non è stato accettato",
+      "invalid_code": "Accesso non riuscito. Controlla il codice."
+    },
+    "abort": {
+      "already_configured": "Questo maso è già configurato",
+      "reauth_successful": "Accesso rinnovato",
+      "wrong_account": "Questo accesso appartiene a un altro maso"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_delivery": {
+        "name": "Ultima consegna"
+      },
+      "last_delivery_date": {
+        "name": "Data dell'ultima consegna"
+      },
+      "milk_temperature": {
+        "name": "Temperatura del latte"
+      },
+      "month_quantity": {
+        "name": "Latte di questo mese"
+      },
+      "reference_quantity": {
+        "name": "Quantità di riferimento"
+      },
+      "reference_delivered": {
+        "name": "Consegnato sulla quantità di riferimento"
+      },
+      "fat": {
+        "name": "Grasso"
+      },
+      "protein": {
+        "name": "Proteine"
+      },
+      "urea": {
+        "name": "Urea"
+      },
+      "cell_count": {
+        "name": "Cellule somatiche"
+      },
+      "germ_count": {
+        "name": "Carica batterica"
+      }
+    }
+  }
+}

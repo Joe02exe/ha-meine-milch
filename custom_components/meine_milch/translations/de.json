@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Meine Milch",
+        "description": "Gib die beim Milchhof hinterlegte Telefonnummer ein, so wie in der App Meine Milch. Du bekommst einen Code per SMS.",
+        "data": {
+          "phone_number": "Telefonnummer"
+        }
+      },
+      "code": {
+        "title": "SMS-Code",
+        "description": "Gib den Code aus der SMS ein.",
+        "data": {
+          "code": "SMS-Code"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Neu anmelden",
+        "description": "Deine Anmeldung ist abgelaufen. Mit Weiter bekommst du einen neuen Code per SMS."
+      }
+    },
+    "error": {
+      "cannot_connect": "Server nicht erreichbar",
+      "phone_not_accepted": "Die Telefonnummer wurde nicht akzeptiert",
+      "invalid_code": "Anmeldung fehlgeschlagen. Bitte Code prüfen."
+    },
+    "abort": {
+      "already_configured": "Dieser Hof ist bereits eingerichtet",
+      "reauth_successful": "Anmeldung erneuert",
+      "wrong_account": "Diese Anmeldung gehört zu einem anderen Hof"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_delivery": {
+        "name": "Letzte Lieferung"
+      },
+      "last_delivery_date": {
+        "name": "Datum der letzten Lieferung"
+      },
+      "milk_temperature": {
+        "name": "Milchtemperatur"
+      },
+      "month_quantity": {
+        "name": "Milch in diesem Monat"
+      },
+      "reference_quantity": {
+        "name": "Referenzmenge"
+      },
+      "reference_delivered": {
+        "name": "Auf Referenzmenge geliefert"
+      },
+      "fat": {
+        "name": "Fett"
+      },
+      "protein": {
+        "name": "Eiweiß"
+      },
+      "urea": {
+        "name": "Harnstoff"
+      },
+      "cell_count": {
+        "name": "Zellzahl"
+      },
+      "germ_count": {
+        "name": "Keimzahl"
+      }
+    }
+  }
+}
